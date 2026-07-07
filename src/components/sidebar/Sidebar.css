@@ -1,0 +1,44 @@
+.sidebar{
+    width:220px;
+    height:calc(100vh - 70px);
+    border-right:1px solid #2d2d2d;
+    position:fixed;
+    top:70px;
+    flex-shrink: 0;
+    left: 0;
+    z-index: 900;
+    overflow-y:auto;
+}
+
+.sidebar ul{
+  list-style:none;
+}
+
+.sidebar li{
+  margin:8px 12px;
+  list-style: none;
+}
+.sidebar a{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  text-decoration:none;
+  color:#b3b3b3;
+  padding:14px 18px;
+  border-radius:10px;
+  transition:.3s;
+
+}
+.sidebar i{
+
+    font-size:22px;
+
+}
+.sidebar span{
+    font-size:16px;
+    font-weight:500;
+}
+.sidebar a.active{
+  color: #1DB954;
+  font-weight: bold;
+}

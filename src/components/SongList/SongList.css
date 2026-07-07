@@ -1,0 +1,2 @@
+.song-list{ display:flex; flex-wrap:wrap; gap:24px; margin-top:20px; }
+.song-list-status{ margin-top:20px; color:#b3b3b3; }
